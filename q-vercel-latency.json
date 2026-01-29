@@ -1,0 +1,5 @@
+q-vercel-latency/
+├──index.py
+├── requirements.txt
+├── vercel.json
+└── q-vercel-latency.json
